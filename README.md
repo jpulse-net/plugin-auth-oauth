@@ -1,4 +1,4 @@
-# jPulse Framework / Plugins / Auth-OAuth / README v1.0.5
+# jPulse Framework / Plugins / Auth-OAuth / README v1.0.6
 
 OAuth 2.0 / OpenID Connect (OIDC) single sign-on plugin for jPulse Framework. Supports public sites (Google) and org-internal sites (Microsoft Entra ID, Okta, Auth0, Keycloak, ADFS via generic OIDC discovery), plus a manual OAuth2 preset for non-OIDC providers.
 
@@ -119,6 +119,7 @@ This plugin extends the user schema with:
 
 ## Plugin Releases
 
+- **1.0.6, 2026-12-14 - License**: The plugin ships its own LICENSE file with the verbatim MariaDB Business Source License 1.1 text, a per-plugin Licensed Work parameter, Change Date 2030-01-01 converting to AGPL v3.0 (per version, with the canonical 4-year backstop), and the usage-reporting addendum as additional terms. `package.json` carries SPDX `BUSL-1.1`; `@license` source headers updated. No product change.
 - **1.0.5, 2026-09-30**: The shield from the plugin icon also shows on Connected Accounts in the user menu, on the profile tabs, in the page title, and on the plugins-index card. Generic provider icons are unchanged.
 - **1.0.4, 2026-09-30 - Bugfix**: The login-page provider list is cached for real. Since 1.0.0 the Redis path was `plugin:auth-oauth:config`. A cache write only accepts `controller`, `model`, `view`, or `util` as the first segment, so every write was rejected, every login-page render read MongoDB, and the rejection was logged. The path is now `model:oauthProvider:config` (same 20-second TTL; a provider-list save still clears it). The plugin icon on Admin → Plugins and the config page is an inline SVG (a shield with a keyhole) instead of the 🔑 emoji. No config or schema changes.
 - **1.0.3, 2026-08-02 - Bugfix**: Fixes `redirect_uri_mismatch` at Google's consent screen on any deployment behind a TLS-terminating reverse proxy (e.g. the framework's own reference nginx config) - found on `bubblemap.net`'s very first live Google login attempt. `computeRedirectUri()` and the callback handler's `currentUrl` reconstruction both used Express's `req.protocol` directly, which resolves to `http` behind a proxy since the framework never calls `app.set('trust proxy', ...)` (a framework-level gap, filed as `W-203` - not fixed in this plugin release). Both call sites now go through a new `getRequestProtocol()` helper that prefers `X-Forwarded-Proto`, mirroring the plugin's existing `getClientIp()` pattern for the same class of problem with IP addresses. No config or schema changes.

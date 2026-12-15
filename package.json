@@ -1,6 +1,6 @@
 {
     "name": "@jpulse-net/plugin-auth-oauth",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "type": "module",
     "description": "OAuth 2.0 / OpenID Connect single sign-on plugin for jPulse Framework",
     "keywords": [
@@ -13,7 +13,7 @@
         "authentication"
     ],
     "author": "jPulse Team <team@jpulse.net>",
-    "license": "BSL-1.1",
+    "license": "BUSL-1.1",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/jpulse-net/plugin-auth-oauth.git"

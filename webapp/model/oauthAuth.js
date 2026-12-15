@@ -8,12 +8,12 @@
  *                   that navigates to the dedicated linked-accounts page, see W-197 design doc §"UI
  *                   Components") rather than trying to model each provider as a W-107 field.
  * @file            plugins/auth-oauth/webapp/model/oauthAuth.js
- * @version         1.0.5
- * @release         2026-09-30
+ * @version         1.0.6
+ * @release         2026-12-14
  * @repository      https://github.com/jpulse-net/plugin-auth-oauth
  * @author          Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
  * @copyright       2025-2026 Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
- * @license         BSL 1.1 -- see LICENSE file; for commercial use: team@jpulse.net
+ * @license         BUSL-1.1 -- see LICENSE file; for commercial use: team@jpulse.net
  * @genai           80%, Cursor 3.12, Claude Sonnet 5
  */
 

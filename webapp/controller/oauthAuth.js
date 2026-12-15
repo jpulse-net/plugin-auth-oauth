@@ -40,12 +40,12 @@
  *                   login-page cache; the create/update/delete endpoints remain available as a
  *                   standalone API surface but the admin UI no longer drives them.
  * @file            plugins/auth-oauth/webapp/controller/oauthAuth.js
- * @version         1.0.5
- * @release         2026-09-30
+ * @version         1.0.6
+ * @release         2026-12-14
  * @repository      https://github.com/jpulse-net/plugin-auth-oauth
  * @author          Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
  * @copyright       2025-2026 Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
- * @license         BSL 1.1 -- see LICENSE file; for commercial use: team@jpulse.net
+ * @license         BUSL-1.1 -- see LICENSE file; for commercial use: team@jpulse.net
  * @genai           80%, Cursor 3.12, Claude Sonnet 5
  */
 

@@ -10,12 +10,12 @@
  *                   break out of value="..."). JSDOM is constructed by hand rather than via
  *                   testEnvironment: jsdom, which isn't installed - only the `jsdom` package is.
  * @file            plugins/auth-oauth/webapp/tests/unit/view/provider-renderer.test.js
- * @version         1.0.5
- * @release         2026-09-30
+ * @version         1.0.6
+ * @release         2026-12-14
  * @repository      https://github.com/jpulse-net/plugin-auth-oauth
  * @author          Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
  * @copyright       2025-2026 Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
- * @license         BSL 1.1 -- see LICENSE file; for commercial use: team@jpulse.net
+ * @license         BUSL-1.1 -- see LICENSE file; for commercial use: team@jpulse.net
  * @genai           80%, Cursor 3.12, Claude Sonnet 5
  */
 
